@@ -1,0 +1,2 @@
+use the id="nameofelement" for elements now so css styling is easier
+add reference page with links to all images or something
