@@ -1,0 +1,8 @@
+Reading the two articles and watching the YouTube video gave
+me a much clearer understanding of what it means to be a full stack developer and the skills 
+involved. It gave me insight into the different layers of web development, including front-end 
+and back-end technologies, and how they work together to create a complete website. 
+They also emphasized the importance of learning the basics first, like structuring HTML and styling with CSS in a seperate file/folder,
+which directly helped me organize and style my War Thunder website for this class.
+They also introduced me to best practices, such as keeping code organized and making sites user-friendly,
+which I tried to apply in my project.
